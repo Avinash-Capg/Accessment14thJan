@@ -1,0 +1,14 @@
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/bin/Debug/net10.0/WorkForceMgmtSystem
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/bin/Debug/net10.0/WorkForceMgmtSystem.deps.json
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/bin/Debug/net10.0/WorkForceMgmtSystem.runtimeconfig.json
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/bin/Debug/net10.0/WorkForceMgmtSystem.dll
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/bin/Debug/net10.0/WorkForceMgmtSystem.pdb
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.AssemblyInfoInputs.cache
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.AssemblyInfo.cs
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.csproj.CoreCompileInputs.cache
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.dll
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/refint/WorkForceMgmtSystem.dll
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.pdb
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/WorkForceMgmtSystem.genruntimeconfig.cache
+/Users/avinashkumar/Desktop/Accessment14thJan/WorkForceMgmtSystem/obj/Debug/net10.0/ref/WorkForceMgmtSystem.dll
